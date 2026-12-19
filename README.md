@@ -129,17 +129,10 @@ This turns the trained quantum model into an interactive tool.
 ---
 
 ## 📂 Repository Structure
-├── leo-football1.ipynb
-├── figures/
-├── qnn_decision_surface.png
-├── permutation_feature_importance.png
-└── data.png
-├── README.md
-
-
-
-
----
+- [QNN_soccer_prediction.ipynb](QNN_soccer_prediction.ipynb)
+- [Decision surface](qnn_decision_surface.png)
+- [Feature importance](permutation_feature_importance.png)
+- [Data preview](data.jpg)
 
 ## 🔗 Kaggle Notebook (with outputs)
 
