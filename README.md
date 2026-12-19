@@ -76,7 +76,7 @@ Feature scaling is done **after train/val/test split** to avoid leakage.
 
 ## 📈 Training & Evaluation
 
-- Balanced dataset (50% success / 50% failure)
+- Balanced sample (50% successful passes and 50% unsuccessful passes). Predicted probabilities would need calibration on a representative match sample before use as real-world success rates.
 - Train / validation / test split
 - Loss: `BCEWithLogitsLoss`
 - Best model selected by **validation accuracy**
@@ -157,4 +157,3 @@ Feel free to open issues or reach out if you’d like to discuss:
 - Quantum ML
 - Sports analytics
 - Hybrid quantum–classical models
-
